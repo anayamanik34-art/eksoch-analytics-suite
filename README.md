@@ -36,3 +36,15 @@ The full source code, setup scripts and sample data are included with the [Gumro
 ---
 
 Part of [Eksoch Analytics](https://github.com/anayamanik34-art): privacy-first tools for small businesses.
+
+## Screenshots
+
+The product overview image above previews the suite. The Gumroad listing contains additional product visuals.
+
+## Business value
+
+The suite groups common seller, freelancer, job-seeker, finance, and agency workflows into one local-first desktop product, reducing the need to move routine records between unrelated tools. Its beta status and unverified features are listed above.
+
+## Installation
+
+Use the Windows download and setup instructions included with the [Gumroad product](https://eksochanalytics.gumroad.com/l/ndwnu). This GitHub repository does not contain the source code or installer.
